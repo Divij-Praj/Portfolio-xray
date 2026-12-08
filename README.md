@@ -26,16 +26,6 @@ pytest
 streamlit run app.py
 ```
 
-Click "Try a sample portfolio", or upload `sample_data/sample_transactions.csv`.
-
-## Put it online (free)
-
-1. Push this repo to GitHub (public).
-2. Go to share.streamlit.io, sign in with GitHub, choose the repo, set the main file to `app.py`, deploy.
-3. Every push to GitHub redeploys the site.
-
-Note: on a hosted app the file passes through the host's servers. The app does not save it, but do not claim it never leaves the user's device.
-
 ## Roadmap
 
 1. Week 1: validate XIRR and gains against a real platform's reported numbers; document differences
@@ -44,9 +34,6 @@ Note: on a hosted app the file passes through the host's servers. The app does n
 4. Week 4: stress tests UI with Nifty 50 benchmark; confirm scenario dates from index data
 5. Week 5: deploy (Streamlit Community Cloud), screenshots, privacy note
 6. Week 6: get 10+ real users, write the 2-page methodology note (assumptions, limits of VaR, tax simplifications)
-
-## Known limitations (state these honestly in the write-up)
-
 - Tax ignores surcharge, cess, STT, grandfathering of pre-2018 lots, and loss carry-forward
 - Parametric VaR assumes normal returns and understates tail risk
 - Stress windows are approximate peak-to-trough dates
